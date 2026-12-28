@@ -2,6 +2,7 @@
 
 <img src="assets/header.svg" alt="Pritam Mukherjee, AI agent, harness and backend engineer sailing the Grand Line of AI" width="100%"/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-joemukherjee.github.io-c8102e?style=for-the-badge&logo=githubpages&logoColor=white)](https://joemukherjee.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joe-mukherjee786/)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pritammukherjeejoey786@gmail.com)
 [![Meta-Evolver](https://img.shields.io/badge/Meta--Evolver-open%20source-ffd25e?style=for-the-badge&logo=github&logoColor=black)](https://github.com/JoeMukherjee/Meta-Evolver)
