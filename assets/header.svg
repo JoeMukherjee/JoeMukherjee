@@ -54,7 +54,7 @@
   <text x="62" y="192" font-family="'Trebuchet MS', Verdana, sans-serif" font-size="22" fill="#ffd25e" letter-spacing="3">AI AGENT &#183; HARNESS &#183; BACKEND ENGINEER</text>
   <g font-family="'Trebuchet MS', Verdana, sans-serif" font-size="20" fill="#ffffff">
     <text x="62" y="232"><animate attributeName="opacity" values="1;1;0;0;0;0;0;0;1" keyTimes="0;.22;.25;.5;.5;.75;.75;.97;1" dur="12s" repeatCount="indefinite"/>Sailing the Grand Line of AI agents</text>
-    <text x="62" y="232" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.25;.28;.47;.5;.97;1" dur="12s" repeatCount="indefinite"/>Xeon AMX latency: 1,260 ms to 9.1 ms</text>
+    <text x="62" y="232" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;.25;.28;.47;.5;.97;1" dur="12s" repeatCount="indefinite"/>Xeon AMX latency: 1,367 ms to 10 ms</text>
     <text x="62" y="232" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.53;.72;.75;1" dur="12s" repeatCount="indefinite"/>Self-improving harnesses, evals and loops</text>
     <text x="62" y="232" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.75;.78;.97;1" dur="12s" repeatCount="indefinite"/>Bengaluru, India &#183; open to new crews</text>
   </g>

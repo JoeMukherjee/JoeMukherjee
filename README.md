@@ -18,7 +18,7 @@
 I build AI agents that actually work in production: harnesses, evals, memory and fast inference. Based in **Bengaluru, India**, currently at **Dotsin.ai x Assessli**, and open to new crews that take agent engineering seriously.
 
 <div align="center">
-<img src="assets/poster.svg" alt="Wanted poster style card: Pritam Mukherjee, known for Meta-Evolver, 138x faster Xeon AMX inference and two arXiv papers" width="90%"/>
+<img src="assets/poster.svg" alt="Wanted poster style card: Pritam Mukherjee, known for Meta-Evolver, 133x faster Xeon AMX inference and two arXiv papers" width="90%"/>
 </div>
 
 ## 🧭 The Grand Line I sail
@@ -26,7 +26,7 @@ I build AI agents that actually work in production: harnesses, evals, memory and
 | 🏴‍☠️ Crew role | What I do there |
 |---|---|
 | **Agent harnesses** | [Meta-Evolver](https://github.com/JoeMukherjee/Meta-Evolver): an open-source, self-improving agent harness with loops, evals and a test suite behind it |
-| **Inference and serving** | Intel Xeon AMX work with OpenVINO (BF16/INT8): latency from 1,260 ms to 9.1 ms |
+| **Inference and serving** | Intel Xeon AMX work with OpenVINO (BF16/INT8): latency from 1,367 ms to 10 ms |
 | **Causal and behavioural AI** | Co-author of two arXiv papers: 2606.09672 and 2605.27580 |
 | **AI backend systems** | FastAPI and TypeScript services, Kafka and Redis streams, Memgraph and Qdrant |
 
